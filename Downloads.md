@@ -1,5 +1,8 @@
 All of our downloads are available through GutHub.
 
+* [TinyMUSH 3.2 and olders](https://github.com/TinyMUSH/Historical-TinyMUSH/releases)
+* [TinyMUSH 3.3 (Currently in Alpha)](https://github.com/TinyMUSH/TinyMUSH/releases)
+
 TinyMUSH 3 contains an Update utility which can be run to automatically download and apply patches. This is usually the easiest way to upgrade between versions.
 
 Be sure to read the CHANGES file whenever you install a new version!
