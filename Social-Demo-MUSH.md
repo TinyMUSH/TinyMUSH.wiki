@@ -1,1 +1,1 @@
-The social/demo MUSH is currently down.
+The social/demo MUSH is accessible at **tinymush.net** on port **6250**.
