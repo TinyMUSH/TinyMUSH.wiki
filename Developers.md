@@ -1,6 +1,6 @@
 Here's a list of current and past developers who have contributed to TinyMUSH.
 
-**TinyMUSH 3.3**
+**TinyMUSH 4.0/3.3**
 * Eddy Beaupré ("Tyr Hywkar")
 
 **TinyMUSH 3.2**
