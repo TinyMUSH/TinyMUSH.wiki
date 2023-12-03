@@ -1,4 +1,4 @@
-TinyMUSH is a descendant of the TinyMUD server, and thus supports multi-user communication in a text-based "virtual world" format, via TCP/IP connections (presumably, but not necessarily, Internet connections). The end result looks much like text adventures games of the mid-1980s. Though its simplest application is as a chat server, TinyMUSH 3 is intended to have the flexibility and power to support highly complex roleplaying environments
+TinyMUSH is a descendant of the TinyMUD server, and thus supports multi-user communication in a text-based "virtual world" format, via TCP/IP connections (presumably, but not necessarily, Internet connections). The end result looks much like text adventures games of the mid-1980s. Though its simplest application is as a chat server, TinyMUSH is intended to have the flexibility and power to support highly complex roleplaying environments
 
 ### About TinyMUSH
 
