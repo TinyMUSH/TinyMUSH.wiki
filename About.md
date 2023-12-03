@@ -1,3 +1,9 @@
+**TinyMUSH 4.0 Credits**
+
+Thanks to the following people who commited patch or helped solving issues:
+
+ * Lydia Leong for giving lots of usefull inputs.
+
 **TinyMUSH 3.3 Credits**
 
 Thanks to the following people who commited patch or helped solving issues:
